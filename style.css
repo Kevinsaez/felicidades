@@ -51,7 +51,7 @@ body {
     left: 50%;
     font-family: 'Marck Script', cursive;
     font-size: 72px;
-    letter-spacing: 12px;
+    letter-spacing: 72px;
 }
 
 #happy:after {
@@ -75,7 +75,7 @@ body {
     top: 60%;
     left: 50%;
     font-family: 'Antonio', sans-serif;
-    font-size: 40px;
+    font-size: 30px;
     letter-spacing: 18px;
 }
 
